@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "290161174437",
+    "project_id": "firestoreimage-a376a",
+    "storage_bucket": "firestoreimage-a376a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290161174437:android:b37f3b752598e3e10c2a4c",
+        "android_client_info": {
+          "package_name": "sc.example.firestoreimage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc0qKysXWRE4wYMa5ZOZXSFUoC_UYOoUU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
